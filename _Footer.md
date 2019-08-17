@@ -1,1 +1,1 @@
-&copy;&nbsp;2019![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=2ahUKEwiyioS6oYrkAhXJ4KYKHcwuCuQQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.freepng.ru%2Fpng-8tlnso%2F&psig=AOvVaw3GrO7cUnCPtfqWfevANAY-&ust=1566143505975821)
+&copy;&nbsp;2019
