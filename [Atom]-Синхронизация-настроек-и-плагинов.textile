@@ -1,0 +1,5 @@
+Редактор "Atom atom.io":https://atom.io
+Аккаунт на "github.com":https://github.comgithub.com
+
+<h1>Создание персонального GitHub token</h1>
+<p>Перейдите по ссылке для "создания нового token":https://github.com/settings/tokens/new, введите свой пароль, в списке доступов отметьте <b>gist — Create gists</b>, нажмите кнопку <b>Generate token</b> и скопируйте выданный вам token. Он пригодиться нам чуть позже, скопируйте его куда-то понадежнее.</p>
